@@ -46,5 +46,13 @@
     "price": 234,
     "description": "sasas",
     "image": "https://fastly.picsum.photos/id/0/5000/3333.jpg?hmac=_j6ghY5fCfSD6tvtcV74zXivkJSPIfR9B8w34XeQmvU"
+  },
+  {
+    "id": 7,
+    "name": "hampers",
+    "category": "Lighting",
+    "price": 3333,
+    "description": "dddeadw",
+    "image": "https://fastly.picsum.photos/id/26/4209/2769.jpg?hmac=vcInmowFvPCyKGtV7Vfh7zWcA_Z0kStrPDW3ppP0iGI"
   }
 ]
